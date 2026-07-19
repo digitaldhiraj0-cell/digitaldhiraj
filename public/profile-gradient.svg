@@ -1,0 +1,12 @@
+<svg width="900" height="1125" viewBox="0 0 900 1125" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1125" fill="#EFF6FF"/>
+  <circle cx="225" cy="190" r="260" fill="#BFDBFE"/>
+  <circle cx="735" cy="890" r="340" fill="#2563EB" fill-opacity="0.18"/>
+  <path d="M0 930C195 785 357 760 486 855C620 953 756 948 900 840V1125H0V930Z" fill="#1D4ED8" fill-opacity="0.16"/>
+  <rect x="224" y="210" width="452" height="670" rx="226" fill="#DBEAFE"/>
+  <circle cx="450" cy="392" r="122" fill="#93C5FD"/>
+  <path d="M225 817C251 667 333 584 450 584C567 584 649 667 675 817C686 880 638 936 574 936H326C262 936 214 880 225 817Z" fill="#2563EB"/>
+  <path d="M278 168H622C665 168 700 203 700 246V934C700 977 665 1012 622 1012H278C235 1012 200 977 200 934V246C200 203 235 168 278 168Z" stroke="white" stroke-opacity="0.72" stroke-width="2"/>
+  <path d="M276 187H624C656 187 681 213 681 244V934C681 966 656 992 624 992H276C244 992 219 966 219 934V244C219 213 244 187 276 187Z" stroke="#2563EB" stroke-opacity="0.18" stroke-width="2"/>
+  <text x="450" y="1040" text-anchor="middle" fill="#1E3A8A" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Digital Dhiraj</text>
+</svg>
