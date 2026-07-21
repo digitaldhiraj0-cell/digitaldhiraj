@@ -1,9 +1,22 @@
+"use client";
+
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
+import { useLanguage } from "@/components/providers/language-provider";
 import { brand, contactLinks, navItems } from "@/constants/site";
 
 export function Footer() {
+  const { t } = useLanguage();
+  const navLabels = [
+    t.nav.services,
+    t.nav.results,
+    t.nav.process,
+    t.nav.work,
+    t.nav.resume,
+    t.nav.contact,
+  ];
+
   return (
     <footer className="border-t border-slate-200 bg-slate-50 py-12 dark:border-white/10 dark:bg-slate-950">
       <div className="section-shell grid gap-10 md:grid-cols-[1.2fr_0.8fr_0.8fr]">
@@ -21,29 +34,28 @@ export function Footer() {
             <span className="text-sm tracking-[0.14em]">DIGITAL DHIRAJ</span>
           </div>
           <p className="max-w-md text-sm leading-7 text-slate-600 dark:text-slate-300">
-            Research-led marketing strategy, CRO, AI systems, and Next.js
-            execution for brands that want clarity before scale.
+            {t.footer.copy}
           </p>
         </div>
         <div>
           <h2 className="mb-4 text-sm font-semibold text-slate-950 dark:text-white">
-            Navigation
+            {t.footer.navigation}
           </h2>
           <div className="grid gap-3">
-            {navItems.map((item) => (
+            {navItems.map((item, index) => (
               <Link
                 key={item.href}
                 href={item.href}
                 className="text-sm text-slate-600 hover:text-blue-700 dark:text-slate-300 dark:hover:text-blue-200"
               >
-                {item.label}
+                {navLabels[index]}
               </Link>
             ))}
           </div>
         </div>
         <div>
           <h2 className="mb-4 text-sm font-semibold text-slate-950 dark:text-white">
-            Connect
+            {t.footer.connect}
           </h2>
           <div className="grid gap-3">
             {contactLinks.map((item) => (
@@ -63,7 +75,7 @@ export function Footer() {
         <p>
           © {new Date().getFullYear()} {brand.name}. All rights reserved.
         </p>
-        <p>Built for clarity, speed, accessibility, and qualified leads.</p>
+        <p>{t.footer.built}</p>
       </div>
     </footer>
   );

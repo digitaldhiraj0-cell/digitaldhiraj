@@ -4,49 +4,99 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { Send } from "lucide-react";
 import { useForm } from "react-hook-form";
 import { toast } from "sonner";
-import { z } from "zod";
 import { Button } from "@/components/ui/button";
+import { useLanguage } from "@/components/providers/language-provider";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-
-const schema = z.object({
-  name: z.string().min(2, "Please enter your name."),
-  email: z.string().email("Use a valid email address."),
-  company: z.string().min(2, "Tell me who this is for."),
-  message: z.string().min(20, "Share a little context so the call is useful."),
-});
-
-type ContactValues = z.infer<typeof schema>;
+import { contactSchema, type ContactValues } from "@/lib/contact";
 
 export function ContactForm() {
+  const { t } = useLanguage();
+  const formText = t.contact.form;
   const {
     register,
     handleSubmit,
     reset,
     formState: { errors, isSubmitting },
   } = useForm<ContactValues>({
-    resolver: zodResolver(schema),
+    resolver: zodResolver(contactSchema),
   });
 
-  function onSubmit(values: ContactValues) {
-    toast.success("Message drafted", {
-      description: `Thanks ${values.name}. This demo form is ready for your email/API integration.`,
+  async function onSubmit(values: ContactValues) {
+    const response = await fetch("/api/contact", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(values),
     });
-    reset();
+
+    if (!response.ok) {
+      const result = (await response.json().catch(() => null)) as {
+        error?: string;
+      } | null;
+
+      toast.error("Message could not be sent", {
+        description:
+          result?.error ??
+          formText.fallback,
+      });
+      return;
+    }
+
+    toast.success(formText.success, {
+      description: `Thanks ${values.name}. I will reply to your inquiry soon.`,
+    });
+    reset({
+      name: "",
+      email: "",
+      phone: "",
+      location: "",
+      company: "",
+      message: "",
+    });
   }
 
   return (
     <form onSubmit={handleSubmit(onSubmit)} className="grid gap-4" noValidate>
       {[
-        ["name", "Name", "Your name"],
-        ["email", "Email", "you@company.com"],
-        ["company", "Company", "Company or project"],
-      ].map(([name, label, placeholder]) => (
+        {
+          name: "name",
+          label: formText.name,
+          placeholder: formText.namePlaceholder,
+          type: "text",
+        },
+        {
+          name: "email",
+          label: formText.email,
+          placeholder: formText.emailPlaceholder,
+          type: "email",
+        },
+        {
+          name: "phone",
+          label: formText.phone,
+          placeholder: formText.phonePlaceholder,
+          type: "tel",
+        },
+        {
+          name: "location",
+          label: formText.location,
+          placeholder: formText.locationPlaceholder,
+          type: "text",
+        },
+        {
+          name: "company",
+          label: formText.company,
+          placeholder: formText.companyPlaceholder,
+          type: "text",
+        },
+      ].map(({ name, label, placeholder, type }) => (
         <div key={name} className="grid gap-2">
           <Label htmlFor={name}>{label}</Label>
           <Input
             id={name}
+            type={type}
             placeholder={placeholder}
             {...register(name as keyof ContactValues)}
           />
@@ -58,10 +108,10 @@ export function ContactForm() {
         </div>
       ))}
       <div className="grid gap-2">
-        <Label htmlFor="message">What should improve?</Label>
+        <Label htmlFor="message">{formText.message}</Label>
         <Textarea
           id="message"
-          placeholder="Tell me about the funnel, offer, page, or system you want to improve."
+          placeholder={formText.messagePlaceholder}
           {...register("message")}
         />
         {errors.message ? (
@@ -69,7 +119,7 @@ export function ContactForm() {
         ) : null}
       </div>
       <Button type="submit" size="lg" disabled={isSubmitting}>
-        Send project context
+        {isSubmitting ? formText.sending : formText.submit}
         <Send className="h-4 w-4" />
       </Button>
     </form>

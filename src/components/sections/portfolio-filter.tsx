@@ -5,6 +5,7 @@ import { useState } from "react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
+import { useLanguage } from "@/components/providers/language-provider";
 import { projects } from "@/constants/site";
 import type { Project } from "@/types/site";
 import { cn } from "@/lib/utils";
@@ -19,17 +20,25 @@ const filters: Array<Project["category"] | "All"> = [
 
 export function PortfolioFilter() {
   const [active, setActive] = useState<(typeof filters)[number]>("All");
+  const { t } = useLanguage();
   const visible =
     active === "All"
       ? projects
       : projects.filter((project) => project.category === active);
+  const filterLabels: Record<(typeof filters)[number], string> = {
+    All: t.portfolio.filters.all,
+    Growth: t.portfolio.filters.growth,
+    AI: t.portfolio.filters.ai,
+    Development: t.portfolio.filters.development,
+    Research: t.portfolio.filters.research,
+  };
 
   return (
     <>
       <div
         className="mb-8 flex flex-wrap justify-center gap-2"
         role="tablist"
-        aria-label="Project filters"
+        aria-label={t.portfolio.aria}
       >
         {filters.map((filter) => (
           <button
@@ -43,12 +52,18 @@ export function PortfolioFilter() {
                 : "border-slate-200 bg-white text-slate-600 hover:border-blue-200 hover:text-blue-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-300",
             )}
           >
-            {filter}
+            {filterLabels[filter]}
           </button>
         ))}
       </div>
       <div className="grid gap-5 md:grid-cols-2">
-        {visible.map((project) => (
+        {visible.map((project) => {
+          const projectIndex = projects.findIndex(
+            (item) => item.title === project.title,
+          );
+          const projectText = t.portfolio.projects[projectIndex];
+
+          return (
           <Card
             key={project.title}
             className="group overflow-hidden p-6 transition hover:-translate-y-1 hover:shadow-xl"
@@ -63,12 +78,12 @@ export function PortfolioFilter() {
                 </div>
               </div>
             </div>
-            <Badge>{project.category}</Badge>
+            <Badge>{projectText.category}</Badge>
             <h3 className="mt-4 text-xl font-bold text-slate-950 dark:text-white">
-              {project.title}
+              {projectText.title}
             </h3>
             <p className="mt-3 text-sm leading-7 text-slate-600 dark:text-slate-300">
-              {project.description}
+              {projectText.description}
             </p>
             <div className="mt-5 flex flex-wrap gap-2">
               {project.stack.map((item) => (
@@ -83,19 +98,20 @@ export function PortfolioFilter() {
             <div className="mt-6 flex gap-3">
               <Button asChild variant="secondary" size="sm">
                 <a href={project.primaryCta.href}>
-                  {project.primaryCta.label}
+                  {projectText.primary}
                   <ArrowRight className="h-3.5 w-3.5" />
                 </a>
               </Button>
               <Button asChild variant="ghost" size="sm">
                 <a href={project.secondaryCta.href}>
-                  {project.secondaryCta.label}
+                  {projectText.secondary}
                   <Sparkles className="h-3.5 w-3.5" />
                 </a>
               </Button>
             </div>
           </Card>
-        ))}
+          );
+        })}
       </div>
     </>
   );

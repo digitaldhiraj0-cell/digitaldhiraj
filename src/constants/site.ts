@@ -18,7 +18,7 @@ export const brand = {
   name: "Digital Dhiraj",
   person: "Dhiraj",
   email: "hello@digitaldhiraj.com",
-  phone: "+977 9800000000",
+  phone: "+977 9848474690",
   location: "Kathmandu, Nepal",
   calendly: "#contact",
   tagline: "Research-led growth systems for ambitious digital brands.",
@@ -26,16 +26,18 @@ export const brand = {
 
 export const contactLinks = [
   { label: "Email", href: `mailto:${brand.email}` },
-  { label: "Book diagnosis", href: "#contact" },
-  { label: "View services", href: "#services" },
+  { label: "Book diagnosis", href: "/#contact" },
+  { label: "View services", href: "/#services" },
+  { label: "Resume", href: "/resume" },
 ];
 
 export const navItems = [
-  { label: "Services", href: "#services" },
-  { label: "Results", href: "#case-studies" },
-  { label: "Process", href: "#process" },
-  { label: "Work", href: "#portfolio" },
-  { label: "Contact", href: "#contact" },
+  { label: "Services", href: "/#services" },
+  { label: "Results", href: "/#case-studies" },
+  { label: "Process", href: "/#process" },
+  { label: "Work", href: "/#portfolio" },
+  { label: "Resume", href: "/resume" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 export const stats = [
