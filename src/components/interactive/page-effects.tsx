@@ -5,6 +5,7 @@ import { motion, useScroll, useSpring } from "framer-motion";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
+import { useLanguage } from "@/components/providers/language-provider";
 
 export function ReadingProgress() {
   const { scrollYProgress } = useScroll();
@@ -41,19 +42,22 @@ export function BackToTop() {
 }
 
 export function StickyCta() {
+  const { t } = useLanguage();
+
   return (
     <Link
       href="#contact"
       className="fixed bottom-6 left-1/2 z-40 hidden -translate-x-1/2 items-center gap-2 rounded-full border border-slate-200 bg-white/90 px-4 py-2 text-sm font-semibold text-slate-950 shadow-2xl shadow-slate-900/10 backdrop-blur md:flex dark:border-white/10 dark:bg-slate-900/90 dark:text-white"
     >
       <Mail className="h-4 w-4 text-blue-600" />
-      Book a growth diagnosis
+      {t.pageEffects.sticky}
     </Link>
   );
 }
 
 export function CommandMenuHint() {
   const [open, setOpen] = useState(false);
+  const { t } = useLanguage();
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
@@ -89,13 +93,13 @@ export function CommandMenuHint() {
             onClick={(event) => event.stopPropagation()}
           >
             <div className="border-b border-slate-200 px-3 py-3 text-sm text-slate-500 dark:border-white/10 dark:text-slate-400">
-              Quick navigation
+              {t.pageEffects.command}
             </div>
             {[
-              ["Audit my funnel", "#contact"],
-              ["View services", "#services"],
-              ["See case studies", "#case-studies"],
-              ["Review process", "#process"],
+              [t.pageEffects.links[0], "#contact"],
+              [t.pageEffects.links[1], "#services"],
+              [t.pageEffects.links[2], "#case-studies"],
+              [t.pageEffects.links[3], "#process"],
             ].map(([label, href]) => (
               <Link
                 key={href}
