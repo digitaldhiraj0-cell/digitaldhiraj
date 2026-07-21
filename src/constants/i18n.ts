@@ -34,16 +34,19 @@ export const translations = {
     ],
     problem: {
       eyebrow: "Problem",
-      title: "Most growth problems are messaging problems wearing different clothes.",
+      title:
+        "Most growth problems are messaging problems wearing different clothes.",
       copy: "Traffic arrives, but the page does not answer the buyer's private doubts. Ads get clicks, but the promise feels generic. Teams keep redesigning the surface while the real friction sits inside unclear positioning, missing proof, and unspoken objections.",
       solutionEyebrow: "Solution",
-      solutionTitle: "Start with the customer mind, then build the system around it.",
+      solutionTitle:
+        "Start with the customer mind, then build the system around it.",
       solutionCopy:
         "I combine research, strategy, copy, design, AI workflows, and full-stack implementation so every decision maps to what buyers need to believe before they act. The result is a growth asset that feels premium and performs with intent.",
     },
     services: {
       eyebrow: "Services",
-      title: "One senior partner across research, strategy, conversion, AI, and build.",
+      title:
+        "One senior partner across research, strategy, conversion, AI, and build.",
       copy: "Each service is designed to reduce uncertainty, increase trust, and move visitors toward a qualified next step.",
       cta: "Discuss this",
       items: [
@@ -51,74 +54,127 @@ export const translations = {
           title: "Marketing Strategy",
           description:
             "Positioning, funnel architecture, and campaign strategy grounded in buyer psychology.",
-          benefits: ["Sharper offers", "Cleaner acquisition paths", "Better-qualified demand"],
+          benefits: [
+            "Sharper offers",
+            "Cleaner acquisition paths",
+            "Better-qualified demand",
+          ],
         },
         {
           title: "Customer Research",
           description:
             "Interviews, surveys, review mining, and synthesis that reveal why customers buy.",
-          benefits: ["Voice-of-customer insights", "Objection mapping", "Message-market fit"],
+          benefits: [
+            "Voice-of-customer insights",
+            "Objection mapping",
+            "Message-market fit",
+          ],
         },
         {
           title: "Meta Ads",
           description:
             "Creative testing, account structure, and landing page alignment for profitable scaling.",
-          benefits: ["Better hooks", "Lower wasted spend", "Faster learning cycles"],
+          benefits: [
+            "Better hooks",
+            "Lower wasted spend",
+            "Faster learning cycles",
+          ],
         },
         {
           title: "Conversion Optimization",
           description:
             "CRO audits, test roadmaps, and page improvements that reduce friction at every click.",
-          benefits: ["Higher conversion rates", "Clearer CTAs", "Reduced buyer anxiety"],
+          benefits: [
+            "Higher conversion rates",
+            "Clearer CTAs",
+            "Reduced buyer anxiety",
+          ],
         },
         {
           title: "Landing Page Design",
           description:
             "Premium pages that combine persuasive copy, visual hierarchy, and fast execution.",
-          benefits: ["Stronger first impression", "Mobile-ready layouts", "Trust-rich sections"],
+          benefits: [
+            "Stronger first impression",
+            "Mobile-ready layouts",
+            "Trust-rich sections",
+          ],
         },
         {
           title: "AI Prompt Engineering",
           description:
             "Prompt systems and AI workflows that turn scattered expertise into repeatable leverage.",
-          benefits: ["Reusable playbooks", "Research acceleration", "Consistent outputs"],
+          benefits: [
+            "Reusable playbooks",
+            "Research acceleration",
+            "Consistent outputs",
+          ],
         },
         {
           title: "Automation",
           description:
             "Lean operating systems that connect data, marketing workflows, and reporting.",
-          benefits: ["Fewer manual tasks", "Cleaner handoffs", "Decision-ready dashboards"],
+          benefits: [
+            "Fewer manual tasks",
+            "Cleaner handoffs",
+            "Decision-ready dashboards",
+          ],
         },
         {
           title: "Next.js Development",
           description:
             "Fast, accessible, SEO-ready web experiences built with modern full-stack practices.",
-          benefits: ["Core Web Vitals focus", "Reusable components", "Scalable code"],
+          benefits: [
+            "Core Web Vitals focus",
+            "Reusable components",
+            "Scalable code",
+          ],
         },
         {
           title: "SEO",
           description:
             "Technical SEO, content structure, and search-focused information architecture.",
-          benefits: ["Cleaner crawl paths", "Schema-ready pages", "Intent-led content"],
+          benefits: [
+            "Cleaner crawl paths",
+            "Schema-ready pages",
+            "Intent-led content",
+          ],
         },
       ],
     },
     why: {
       eyebrow: "Why choose me",
-      title: "Built for founders who need thinking and execution in the same room.",
+      title:
+        "Built for founders who need thinking and execution in the same room.",
       copy: "You do not need another generic portfolio designer. You need a growth partner who understands why people hesitate and how to move them ethically.",
       rows: [
-        ["Customer research before creative opinions", "Every message is tied to buyer language, objections, and intent."],
-        ["Strategy and implementation stay connected", "The same thinking behind the roadmap carries into the shipped experience."],
-        ["Conversion quality over vanity polish", "Design choices serve comprehension, credibility, speed, and action."],
-        ["AI used for leverage, not theatre", "Prompt systems make research, delivery, and operations more repeatable."],
+        [
+          "Customer research before creative opinions",
+          "Every message is tied to buyer language, objections, and intent.",
+        ],
+        [
+          "Strategy and implementation stay connected",
+          "The same thinking behind the roadmap carries into the shipped experience.",
+        ],
+        [
+          "Conversion quality over vanity polish",
+          "Design choices serve comprehension, credibility, speed, and action.",
+        ],
+        [
+          "AI used for leverage, not theatre",
+          "Prompt systems make research, delivery, and operations more repeatable.",
+        ],
       ],
     },
     caseStudies: {
       eyebrow: "Case studies",
       title: "Proof that better customer understanding compounds.",
       copy: "Representative engagements showing the kind of business problems this site is built to attract.",
-      labels: { problem: "Problem", strategy: "Strategy", execution: "Execution" },
+      labels: {
+        problem: "Problem",
+        strategy: "Strategy",
+        execution: "Execution",
+      },
     },
     testimonials: {
       eyebrow: "Testimonials",
@@ -140,7 +196,8 @@ export const translations = {
     },
     benefits: {
       eyebrow: "Benefits",
-      title: "You leave with more than deliverables. You leave with better decisions.",
+      title:
+        "You leave with more than deliverables. You leave with better decisions.",
       copy: "The transformation is confidence: knowing what to say, what to build, what to measure, and what to stop doing.",
     },
     portfolio: {
@@ -192,7 +249,8 @@ export const translations = {
     },
     about: {
       eyebrow: "About",
-      title: "A strategist who can ship, and a developer who cares why people buy.",
+      title:
+        "A strategist who can ship, and a developer who cares why people buy.",
       copy: "My mission is to help ambitious digital businesses replace guesswork with customer-backed clarity. I value useful research, elegant systems, honest proof, accessible interfaces, and execution that respects the visitor's attention.",
       details: [
         "Based in Kathmandu, working with founders, operators, and growth teams across digital products, services, and SaaS.",
@@ -242,7 +300,8 @@ export const translations = {
         sending: "Sending...",
         success: "Message sent",
         error: "Message could not be sent",
-        fallback: "Please try again or email me directly from the contact details.",
+        fallback:
+          "Please try again or email me directly from the contact details.",
       },
     },
     footer: {
@@ -254,7 +313,12 @@ export const translations = {
     pageEffects: {
       sticky: "Book a growth diagnosis",
       command: "Quick navigation",
-      links: ["Audit my funnel", "View services", "See case studies", "Review process"],
+      links: [
+        "Audit my funnel",
+        "View services",
+        "See case studies",
+        "Review process",
+      ],
     },
   },
   ne: {
@@ -282,7 +346,12 @@ export const translations = {
       imageCopy:
         "Customer research, CRO, AI systems र Next.js execution मार्फत स्पष्ट growth decisions बनाउन सहयोग।",
     },
-    stats: ["सफल growth project", "उत्कृष्ट landing page CVR lift", "research गरिएका बजार", "client satisfaction signal"],
+    stats: [
+      "सफल growth project",
+      "उत्कृष्ट landing page CVR lift",
+      "research गरिएका बजार",
+      "client satisfaction signal",
+    ],
     problem: {
       eyebrow: "समस्या",
       title: "धेरै growth समस्या वास्तवमा messaging समस्या नै हुन्छन्।",
@@ -294,19 +363,89 @@ export const translations = {
     },
     services: {
       eyebrow: "सेवा",
-      title: "Research, strategy, conversion, AI र build का लागि एक senior partner.",
+      title:
+        "Research, strategy, conversion, AI र build का लागि एक senior partner.",
       copy: "हरेक service uncertainty घटाउन, trust बढाउन र qualified next step तर्फ visitor लाई लैजान डिजाइन गरिएको छ।",
       cta: "यसको बारेमा कुरा गरौं",
       items: [
-        { title: "Marketing Strategy", description: "Buyer psychology मा आधारित positioning, funnel architecture र campaign strategy.", benefits: ["स्पष्ट offer", "सफा acquisition path", "Qualified demand"] },
-        { title: "Customer Research", description: "Interviews, surveys र review mining मार्फत ग्राहकले किन किन्छन् भन्ने insight.", benefits: ["Voice-of-customer insight", "Objection mapping", "Message-market fit"] },
-        { title: "Meta Ads", description: "Profitable scaling का लागि creative testing, account structure र landing page alignment.", benefits: ["राम्रो hooks", "कम wasted spend", "छिटो learning cycle"] },
-        { title: "Conversion Optimization", description: "CRO audit, test roadmap र page सुधार जसले friction घटाउँछ।", benefits: ["उच्च conversion rate", "स्पष्ट CTA", "कम buyer anxiety"] },
-        { title: "Landing Page Design", description: "Persuasive copy, hierarchy र fast execution भएको premium page.", benefits: ["बलियो first impression", "Mobile-ready layout", "Trust-rich section"] },
-        { title: "AI Prompt Engineering", description: "Scattered expertise लाई repeatable leverage बनाउने prompt system र AI workflow.", benefits: ["Reusable playbook", "छिटो research", "Consistent output"] },
-        { title: "Automation", description: "Data, marketing workflow र reporting जोड्ने lean operating system.", benefits: ["कम manual task", "सफा handoff", "Decision-ready dashboard"] },
-        { title: "Next.js Development", description: "Fast, accessible र SEO-ready modern full-stack web experience.", benefits: ["Core Web Vitals focus", "Reusable component", "Scalable code"] },
-        { title: "SEO", description: "Technical SEO, content structure र search-focused information architecture.", benefits: ["सफा crawl path", "Schema-ready page", "Intent-led content"] },
+        {
+          title: "Marketing Strategy",
+          description:
+            "Buyer psychology मा आधारित positioning, funnel architecture र campaign strategy.",
+          benefits: [
+            "स्पष्ट offer",
+            "सफा acquisition path",
+            "Qualified demand",
+          ],
+        },
+        {
+          title: "Customer Research",
+          description:
+            "Interviews, surveys र review mining मार्फत ग्राहकले किन किन्छन् भन्ने insight.",
+          benefits: [
+            "Voice-of-customer insight",
+            "Objection mapping",
+            "Message-market fit",
+          ],
+        },
+        {
+          title: "Meta Ads",
+          description:
+            "Profitable scaling का लागि creative testing, account structure र landing page alignment.",
+          benefits: ["राम्रो hooks", "कम wasted spend", "छिटो learning cycle"],
+        },
+        {
+          title: "Conversion Optimization",
+          description:
+            "CRO audit, test roadmap र page सुधार जसले friction घटाउँछ।",
+          benefits: ["उच्च conversion rate", "स्पष्ट CTA", "कम buyer anxiety"],
+        },
+        {
+          title: "Landing Page Design",
+          description:
+            "Persuasive copy, hierarchy र fast execution भएको premium page.",
+          benefits: [
+            "बलियो first impression",
+            "Mobile-ready layout",
+            "Trust-rich section",
+          ],
+        },
+        {
+          title: "AI Prompt Engineering",
+          description:
+            "Scattered expertise लाई repeatable leverage बनाउने prompt system र AI workflow.",
+          benefits: ["Reusable playbook", "छिटो research", "Consistent output"],
+        },
+        {
+          title: "Automation",
+          description:
+            "Data, marketing workflow र reporting जोड्ने lean operating system.",
+          benefits: [
+            "कम manual task",
+            "सफा handoff",
+            "Decision-ready dashboard",
+          ],
+        },
+        {
+          title: "Next.js Development",
+          description:
+            "Fast, accessible र SEO-ready modern full-stack web experience.",
+          benefits: [
+            "Core Web Vitals focus",
+            "Reusable component",
+            "Scalable code",
+          ],
+        },
+        {
+          title: "SEO",
+          description:
+            "Technical SEO, content structure र search-focused information architecture.",
+          benefits: [
+            "सफा crawl path",
+            "Schema-ready page",
+            "Intent-led content",
+          ],
+        },
       ],
     },
     why: {
@@ -314,10 +453,22 @@ export const translations = {
       title: "सोच र execution एउटै ठाउँमा चाहिने founders का लागि बनाइएको।",
       copy: "तपाईंलाई generic portfolio designer होइन, मानिस किन hesitate गर्छन् र ethical तरिकाले कसरी move गराउने भन्ने बुझ्ने growth partner चाहिन्छ।",
       rows: [
-        ["Creative opinion अघि customer research", "हरेक message buyer language, objection र intent सँग जोडिन्छ।"],
-        ["Strategy र implementation जोडिएको", "Roadmap बनाउने सोच shipped experience सम्मै जान्छ।"],
-        ["Vanity polish भन्दा conversion quality", "Design ले comprehension, credibility, speed र action लाई support गर्छ।"],
-        ["AI leverage का लागि", "Prompt systems ले research, delivery र operation repeatable बनाउँछ।"],
+        [
+          "Creative opinion अघि customer research",
+          "हरेक message buyer language, objection र intent सँग जोडिन्छ।",
+        ],
+        [
+          "Strategy र implementation जोडिएको",
+          "Roadmap बनाउने सोच shipped experience सम्मै जान्छ।",
+        ],
+        [
+          "Vanity polish भन्दा conversion quality",
+          "Design ले comprehension, credibility, speed र action लाई support गर्छ।",
+        ],
+        [
+          "AI leverage का लागि",
+          "Prompt systems ले research, delivery र operation repeatable बनाउँछ।",
+        ],
       ],
     },
     caseStudies: {
@@ -398,7 +549,8 @@ export const translations = {
     },
     about: {
       eyebrow: "मेरो बारेमा",
-      title: "Ship गर्न सक्ने strategist, र मानिस किन किन्छन् भन्ने बुझ्ने developer.",
+      title:
+        "Ship गर्न सक्ने strategist, र मानिस किन किन्छन् भन्ने बुझ्ने developer.",
       copy: "मेरो mission ambitious digital businesses लाई guesswork बाट customer-backed clarity तर्फ लैजानु हो। म useful research, elegant systems, honest proof, accessible interfaces र visitor को attention respect गर्ने execution लाई value गर्छु।",
       details: [
         "Kathmandu मा आधारित, digital products, services र SaaS का founders, operators र growth teams सँग काम।",
@@ -416,7 +568,8 @@ export const translations = {
       title: "हरेक हप्ता एउटा उपयोगी growth note पाउनुहोस्।",
       copy: "Customer research, conversion psychology, AI workflows र premium web execution बारे छोटो field notes.",
       badge: "Final CTA",
-      ctaTitle: "Offer बलियो छ तर market अझै unconvinced छ भने belief path fix गर्नुहोस्।",
+      ctaTitle:
+        "Offer बलियो छ तर market अझै unconvinced छ भने belief path fix गर्नुहोस्।",
       ctaCopy:
         "काम गर्नुपर्ने page, funnel, ads वा AI workflow लिएर आउनुहोस्। म friction पत्ता लगाएर focused plan बनाउन सहयोग गर्छु।",
       ctaButton: "Diagnosis बाट सुरु गरौं",
@@ -446,7 +599,8 @@ export const translations = {
         sending: "पठाउँदै...",
         success: "Message पठाइयो",
         error: "Message पठाउन सकिएन",
-        fallback: "फेरि प्रयास गर्नुहोस् वा contact details बाट direct email गर्नुहोस्।",
+        fallback:
+          "फेरि प्रयास गर्नुहोस् वा contact details बाट direct email गर्नुहोस्।",
       },
     },
     footer: {
@@ -458,7 +612,12 @@ export const translations = {
     pageEffects: {
       sticky: "Growth diagnosis बुक गर्नुहोस्",
       command: "छिटो नेभिगेसन",
-      links: ["Funnel audit", "Services हेर्नुहोस्", "Case studies हेर्नुहोस्", "Process हेर्नुहोस्"],
+      links: [
+        "Funnel audit",
+        "Services हेर्नुहोस्",
+        "Case studies हेर्नुहोस्",
+        "Process हेर्नुहोस्",
+      ],
     },
   },
 } as const;

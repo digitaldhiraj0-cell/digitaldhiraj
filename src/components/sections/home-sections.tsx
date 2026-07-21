@@ -179,37 +179,37 @@ export function ServicesSection() {
             const serviceText = t.services.items[index];
 
             return (
-            <Card
-              key={service.title}
-              className="group p-6 transition hover:-translate-y-1 hover:shadow-xl"
-            >
-              <div className="mb-5 grid h-11 w-11 place-items-center rounded-lg bg-blue-600 text-white">
-                <service.icon className="h-5 w-5" />
-              </div>
-              <h3 className="text-xl font-bold text-slate-950 dark:text-white">
-                {serviceText.title}
-              </h3>
-              <p className="mt-3 text-sm leading-7 text-slate-600 dark:text-slate-300">
-                {serviceText.description}
-              </p>
-              <ul className="mt-5 grid gap-2">
-                {serviceText.benefits.map((benefit) => (
-                  <li
-                    key={benefit}
-                    className="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-300"
-                  >
-                    <Check className="h-4 w-4 text-blue-600" />
-                    {benefit}
-                  </li>
-                ))}
-              </ul>
-              <Button asChild variant="ghost" className="mt-5 px-0">
-                <Link href="#contact">
-                  {t.services.cta}
-                  <ArrowRight className="h-4 w-4" />
-                </Link>
-              </Button>
-            </Card>
+              <Card
+                key={service.title}
+                className="group p-6 transition hover:-translate-y-1 hover:shadow-xl"
+              >
+                <div className="mb-5 grid h-11 w-11 place-items-center rounded-lg bg-blue-600 text-white">
+                  <service.icon className="h-5 w-5" />
+                </div>
+                <h3 className="text-xl font-bold text-slate-950 dark:text-white">
+                  {serviceText.title}
+                </h3>
+                <p className="mt-3 text-sm leading-7 text-slate-600 dark:text-slate-300">
+                  {serviceText.description}
+                </p>
+                <ul className="mt-5 grid gap-2">
+                  {serviceText.benefits.map((benefit) => (
+                    <li
+                      key={benefit}
+                      className="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-300"
+                    >
+                      <Check className="h-4 w-4 text-blue-600" />
+                      {benefit}
+                    </li>
+                  ))}
+                </ul>
+                <Button asChild variant="ghost" className="mt-5 px-0">
+                  <Link href="#contact">
+                    {t.services.cta}
+                    <ArrowRight className="h-4 w-4" />
+                  </Link>
+                </Button>
+              </Card>
             );
           })}
         </div>
@@ -566,9 +566,7 @@ export function ContactSection() {
           <h2 className="mt-5 text-4xl font-bold tracking-tight">
             {t.contact.title}
           </h2>
-          <p className="mt-5 leading-8 text-slate-300">
-            {t.contact.copy}
-          </p>
+          <p className="mt-5 leading-8 text-slate-300">{t.contact.copy}</p>
           <div className="mt-8 grid gap-4 text-sm text-slate-300">
             <span className="flex items-center gap-3">
               <Mail className="h-4 w-4 text-blue-300" /> {brand.email}

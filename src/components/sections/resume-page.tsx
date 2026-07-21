@@ -493,8 +493,8 @@ export function ResumePage() {
               Let&apos;s build a clearer growth system.
             </h2>
             <p className="mt-5 max-w-2xl leading-8 text-slate-300">
-              Reach out for growth strategy, conversion improvement, AI
-              workflow design, or a polished Next.js experience.
+              Reach out for growth strategy, conversion improvement, AI workflow
+              design, or a polished Next.js experience.
             </p>
           </div>
           <div className="grid content-start gap-3 sm:grid-cols-2">

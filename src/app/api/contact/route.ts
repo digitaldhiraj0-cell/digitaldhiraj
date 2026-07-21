@@ -15,7 +15,9 @@ function escapeHtml(value: string) {
 }
 
 export async function POST(request: Request) {
-  const parsed = contactSchema.safeParse(await request.json().catch(() => null));
+  const parsed = contactSchema.safeParse(
+    await request.json().catch(() => null),
+  );
 
   if (!parsed.success) {
     return Response.json(

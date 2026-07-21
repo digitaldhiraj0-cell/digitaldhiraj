@@ -38,9 +38,7 @@ export function ContactForm() {
       } | null;
 
       toast.error("Message could not be sent", {
-        description:
-          result?.error ??
-          formText.fallback,
+        description: result?.error ?? formText.fallback,
       });
       return;
     }
