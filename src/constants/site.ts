@@ -17,7 +17,7 @@ import type { CaseStudy, Project, Service } from "@/types/site";
 export const brand = {
   name: "Digital Dhiraj",
   person: "Dhiraj",
-  email: "hello@digitaldhiraj.com",
+  email: "digitaldhiraj0@gmail.com",
   phone: "+977 9848474690",
   location: "Kathmandu, Nepal",
   calendly: "#contact",

@@ -3,6 +3,8 @@ import { contactSchema } from "@/lib/contact";
 
 export const runtime = "nodejs";
 
+const contactEmail = "digitaldhiraj0@gmail.com";
+
 function escapeHtml(value: string) {
   return value
     .replace(/&/g, "&amp;")
@@ -22,13 +24,13 @@ export async function POST(request: Request) {
     );
   }
 
-  const smtpUser = process.env.GMAIL_SMTP_USER;
+  const smtpUser = process.env.GMAIL_SMTP_USER ?? contactEmail;
   const smtpPassword = process.env.GMAIL_APP_PASSWORD;
-  const toEmail = process.env.CONTACT_TO_EMAIL;
+  const toEmail = process.env.CONTACT_TO_EMAIL ?? contactEmail;
 
-  if (!smtpUser || !smtpPassword || !toEmail) {
+  if (!smtpPassword) {
     return Response.json(
-      { error: "Contact email is not configured yet." },
+      { error: "Gmail App Password is not configured yet." },
       { status: 500 },
     );
   }
